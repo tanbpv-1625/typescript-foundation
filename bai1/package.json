@@ -1,0 +1,16 @@
+{
+  "name": "js-core-starter",
+  "version": "1.0.0",
+  "description": "Học liệu kèm theo topic 'JavaScript cốt lõi cho TypeScript' - học phần TypeScript",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node data.mjs",
+    "ex1": "node exercise1.mjs",
+    "ex2": "node exercise2.mjs",
+    "ex3": "node exercise3.mjs",
+    "ex3c": "node exercise3c.mjs",
+    "ex4": "node exercise4.mjs"
+  }
+}

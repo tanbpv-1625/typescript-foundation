@@ -1,0 +1,23 @@
+{
+  "name": "ts-decorator-starter",
+  "version": "1.0.0",
+  "description": "Học liệu kèm theo topic 'Decorators' - học phần TypeScript",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "check": "tsc --noEmit",
+    "build": "tsc",
+    "start": "tsc && node dist/index.js"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.3",
+    "tsx": "4.23.13",
+    "typescript": "5.9.3"
+  },
+  "dependencies": {
+    "reflect-metadata": "0.2.2"
+  }
+}

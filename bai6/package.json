@@ -1,0 +1,19 @@
+{
+  "name": "ts-modeling-starter",
+  "version": "1.0.0",
+  "description": "Học liệu kèm theo topic 'Type-safe modeling' - học phần TypeScript",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "check": "tsc --noEmit",
+    "start": "tsx src/index.ts",
+    "emit": "tsc --noEmit false --outDir dist"
+  },
+  "devDependencies": {
+    "tsx": "4.23.13",
+    "typescript": "5.9.3"
+  }
+}

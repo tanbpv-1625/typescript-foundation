@@ -1,0 +1,19 @@
+{
+  "name": "ts-type-starter",
+  "version": "1.0.0",
+  "description": "Học liệu kèm theo topic 'Type system' - học phần TypeScript",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "check": "tsc --noEmit",
+    "start": "tsx src/index.ts"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.3",
+    "tsx": "4.23.13",
+    "typescript": "5.9.3"
+  }
+}
